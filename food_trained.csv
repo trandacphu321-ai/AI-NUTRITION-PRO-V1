@@ -1,0 +1,401 @@
+name,calories,Data.Protein,Data.Carbohydrate,Data.Fat.Total Lipid,Data.Vitamins.Tổng hợp,Data.Fiber,Data.Sugar Total,category,diet_type
+Gỏi cá kho,656,15,98,26,"Sắt, Vitamin C",0.0,0.0,Gỏi,TangCan
+Cháo cá chiên,799,32,39,19,"Vitamin B6, Canxi",0.0,0.0,Cháo,TangCan
+Miến cá trộn,230,14,83,18,"Vitamin A, Vitamin B12",0.0,0.0,Miến,GiamCan
+Phở tôm trộn,364,9,22,23,"Vitamin A, Sắt",0.0,0.0,Phở,GiuDang
+Gỏi chay nướng,680,15,76,14,"Vitamin A, Vitamin C",0.0,0.0,Gỏi,TangCan
+Lẩu gà nướng,524,22,45,22,"Vitamin B1, Vitamin A",0.0,0.0,Món Việt khác,GiuDang
+Bún heo nướng,575,22,84,13,"Canxi, Sắt",0.0,0.0,Bún,TangCan
+Canh bò luộc,326,36,82,5,"Vitamin B12, Sắt",0.0,0.0,Món Việt khác,GiamCan
+Bánh mì heo luộc,616,13,82,8,"Vitamin A, Vitamin D",0.0,0.0,Bánh,TangCan
+Cơm chay hấp,229,22,96,26,"Canxi, Vitamin B1",0.0,0.0,Cơm,GiamCan
+Phở heo hấp,527,37,52,9,"Vitamin C, Vitamin B1",0.0,0.0,Phở,GiuDang
+Phở chay trộn,315,13,26,29,"Vitamin B6, Canxi",0.0,0.0,Phở,GiamCan
+Phở trứng luộc,634,10,38,8,"Canxi, Vitamin C",0.0,0.0,Phở,TangCan
+Gỏi cá kho,740,7,50,4,"Vitamin B1, Canxi",0.0,0.0,Gỏi,TangCan
+Bún heo nướng,505,12,50,30,"Vitamin B12, Canxi",0.0,0.0,Bún,GiuDang
+Canh tôm nướng,498,25,70,30,"Vitamin B12, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Canh gà xào,747,21,33,16,"Vitamin B1, Vitamin C",0.0,0.0,Món Việt khác,TangCan
+Gỏi cá luộc,509,31,20,27,"Vitamin D, Sắt",0.0,0.0,Gỏi,GiuDang
+Gỏi trứng hấp,575,29,11,18,"Vitamin B1, Vitamin B12",0.0,0.0,Gỏi,TangCan
+Phở cá chiên,470,18,84,4,"Vitamin B12, Canxi",0.0,0.0,Phở,GiuDang
+Cháo trứng xào,697,39,59,27,"Sắt, Vitamin B1",0.0,0.0,Cháo,TangCan
+Cháo cá luộc,661,40,77,28,"Vitamin B1, Vitamin D",0.0,0.0,Cháo,TangCan
+Phở heo trộn,674,34,91,4,"Vitamin B6, Vitamin B12",0.0,0.0,Phở,TangCan
+Canh bò chiên,599,22,55,9,"Vitamin B6, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Lẩu tôm luộc,727,39,83,22,"Vitamin C, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Gỏi cá hấp,187,10,48,9,"Vitamin C, Sắt",0.0,0.0,Gỏi,GiamCan
+Bánh mì heo kho,771,35,24,26,"Vitamin B6, Vitamin D",0.0,0.0,Bánh,TangCan
+Phở cá trộn,278,21,100,16,"Vitamin B6, Sắt",0.0,0.0,Phở,GiamCan
+Bánh mì trứng hấp,293,7,37,30,"Vitamin B12, Vitamin B1",0.0,0.0,Bánh,GiamCan
+Cơm bò trộn,692,9,59,5,"Vitamin A, Vitamin B1",0.0,0.0,Cơm,TangCan
+Gỏi chay hấp,527,40,69,14,"Vitamin B12, Vitamin C",0.0,0.0,Gỏi,GiuDang
+Bún chay hấp,761,22,61,30,"Vitamin B6, Vitamin C",0.0,0.0,Bún,TangCan
+Hủ tiếu cá hấp,546,21,64,25,"Canxi, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu bò luộc,361,33,68,24,"Vitamin B6, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Miến heo hấp,622,11,66,11,"Canxi, Sắt",0.0,0.0,Miến,TangCan
+Hủ tiếu bò nướng,622,36,79,7,"Vitamin C, Sắt",0.0,0.0,Món Việt khác,TangCan
+Lẩu cá xào,461,37,96,21,"Vitamin B1, Vitamin D",0.0,0.0,Món Việt khác,GiuDang
+Bún trứng nướng,378,19,56,28,"Vitamin C, Canxi",0.0,0.0,Bún,GiuDang
+Bánh mì bò hấp,510,33,92,20,"Sắt, Canxi",0.0,0.0,Bánh,GiuDang
+Canh cá luộc,379,8,65,5,"Vitamin D, Vitamin B6",0.0,0.0,Món Việt khác,GiuDang
+Canh cá hấp,355,15,86,10,"Canxi, Vitamin B6",0.0,0.0,Món Việt khác,GiuDang
+Bún bò nướng,265,34,44,19,"Vitamin B1, Vitamin B12",0.0,0.0,Bún,GiamCan
+Lẩu heo kho,264,8,34,20,"Canxi, Vitamin A",0.0,0.0,Món Việt khác,GiamCan
+Hủ tiếu tôm luộc,703,30,43,21,"Canxi, Vitamin B12",0.0,0.0,Món Việt khác,TangCan
+Lẩu heo luộc,197,24,41,6,"Canxi, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Miến trứng trộn,188,32,10,7,"Vitamin D, Vitamin A",0.0,0.0,Miến,GiamCan
+Cơm gà hấp,468,29,91,20,"Vitamin B1, Vitamin B6",0.0,0.0,Cơm,GiuDang
+Phở chay kho,795,11,63,26,"Vitamin A, Vitamin B1",0.0,0.0,Phở,TangCan
+Hủ tiếu cá luộc,765,37,62,7,"Canxi, Sắt",0.0,0.0,Món Việt khác,TangCan
+Bún cá nướng,356,29,56,23,"Vitamin B6, Vitamin A",0.0,0.0,Bún,GiuDang
+Cơm cá luộc,769,6,93,20,"Vitamin B6, Sắt",0.0,0.0,Cơm,TangCan
+Miến heo trộn,194,21,16,30,"Vitamin D, Canxi",0.0,0.0,Miến,GiamCan
+Gỏi tôm kho,790,26,36,7,"Canxi, Sắt",0.0,0.0,Gỏi,TangCan
+Hủ tiếu tôm chiên,406,37,17,18,"Vitamin A, Vitamin B6",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu heo nướng,509,6,96,14,"Vitamin B1, Sắt",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu cá xào,211,24,33,28,"Canxi, Vitamin A",0.0,0.0,Món Việt khác,GiamCan
+Gỏi chay chiên,196,11,91,4,"Vitamin B6, Vitamin A",0.0,0.0,Gỏi,GiamCan
+Bánh mì trứng trộn,334,32,69,12,"Vitamin B6, Canxi",0.0,0.0,Bánh,GiamCan
+Bún cá luộc,432,7,69,22,"Vitamin B6, Sắt",0.0,0.0,Bún,GiuDang
+Miến heo chiên,495,16,96,12,"Vitamin B1, Vitamin B6",0.0,0.0,Miến,GiuDang
+Cháo tôm trộn,171,15,98,25,"Vitamin C, Sắt",0.0,0.0,Cháo,GiamCan
+Gỏi trứng trộn,782,8,15,8,"Vitamin B6, Vitamin B1",0.0,0.0,Gỏi,TangCan
+Miến bò xào,704,31,99,8,"Sắt, Vitamin A",0.0,0.0,Miến,TangCan
+Canh heo hấp,778,37,84,7,"Vitamin A, Sắt",0.0,0.0,Món Việt khác,TangCan
+Hủ tiếu heo hấp,523,35,46,21,"Vitamin D, Vitamin A",0.0,0.0,Món Việt khác,GiuDang
+Cơm tôm chiên,732,14,66,19,"Sắt, Canxi",0.0,0.0,Cơm,TangCan
+Gỏi chay luộc,600,22,84,15,"Vitamin B6, Vitamin A",0.0,0.0,Gỏi,TangCan
+Gỏi heo trộn,392,18,12,17,"Vitamin B1, Canxi",0.0,0.0,Gỏi,GiuDang
+Bún bò nướng,616,25,65,8,"Vitamin A, Vitamin D",0.0,0.0,Bún,TangCan
+Lẩu heo xào,631,16,47,9,"Vitamin A, Vitamin D",0.0,0.0,Món Việt khác,TangCan
+Miến chay kho,605,21,38,12,"Sắt, Vitamin B1",0.0,0.0,Miến,TangCan
+Gỏi heo trộn,376,15,10,4,"Vitamin B6, Vitamin C",0.0,0.0,Gỏi,GiuDang
+Bún tôm kho,268,36,85,8,"Vitamin B1, Vitamin D",0.0,0.0,Bún,GiamCan
+Phở gà hấp,358,22,45,11,"Vitamin B12, Vitamin D",0.0,0.0,Phở,GiuDang
+Hủ tiếu tôm trộn,446,23,96,7,"Canxi, Sắt",0.0,0.0,Món Việt khác,GiuDang
+Canh bò chiên,408,33,29,8,"Vitamin B1, Vitamin C",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu gà luộc,378,18,10,6,"Vitamin B6, Vitamin A",0.0,0.0,Món Việt khác,GiuDang
+Bánh mì tôm hấp,404,23,12,10,"Canxi, Vitamin B6",0.0,0.0,Bánh,GiuDang
+Gỏi chay xào,547,23,61,29,"Canxi, Vitamin B12",0.0,0.0,Gỏi,GiuDang
+Hủ tiếu bò chiên,165,19,12,15,"Vitamin B6, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Cơm trứng luộc,554,13,47,8,"Sắt, Vitamin A",0.0,0.0,Cơm,TangCan
+Lẩu trứng trộn,641,24,60,10,"Vitamin A, Vitamin B12",0.0,0.0,Món Việt khác,TangCan
+Canh bò nướng,726,27,30,16,"Vitamin A, Vitamin B1",0.0,0.0,Món Việt khác,TangCan
+Canh tôm nướng,533,32,49,14,"Vitamin B1, Vitamin D",0.0,0.0,Món Việt khác,GiuDang
+Bánh mì tôm hấp,403,20,66,29,"Vitamin A, Vitamin C",0.0,0.0,Bánh,GiuDang
+Miến gà trộn,775,15,24,14,"Vitamin B1, Vitamin B12",0.0,0.0,Miến,TangCan
+Canh gà nướng,280,6,24,6,"Vitamin B6, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Cơm tôm chiên,585,6,79,4,"Vitamin B1, Sắt",0.0,0.0,Cơm,TangCan
+Gỏi cá trộn,663,10,39,27,"Vitamin B12, Vitamin B6",0.0,0.0,Gỏi,TangCan
+Cháo gà trộn,478,32,71,8,"Vitamin B1, Vitamin A",0.0,0.0,Cháo,GiuDang
+Canh chay luộc,324,12,68,11,"Vitamin B6, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Phở cá kho,428,26,69,3,"Vitamin C, Vitamin B6",0.0,0.0,Phở,GiuDang
+Canh bò xào,536,9,25,22,"Vitamin B6, Vitamin B12",0.0,0.0,Món Việt khác,GiuDang
+Canh bò nướng,218,7,64,13,"Vitamin C, Sắt",0.0,0.0,Món Việt khác,GiamCan
+Bún heo kho,289,25,57,25,"Vitamin B12, Vitamin B1",0.0,0.0,Bún,GiamCan
+Miến heo trộn,357,33,56,22,"Vitamin B6, Vitamin C",0.0,0.0,Miến,GiuDang
+Canh tôm xào,202,6,61,4,"Vitamin B12, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Bánh mì trứng luộc,478,38,95,24,"Vitamin C, Vitamin D",0.0,0.0,Bánh,GiuDang
+Gỏi cá chiên,757,24,32,24,"Vitamin B1, Canxi",0.0,0.0,Gỏi,TangCan
+Bún tôm xào,269,13,52,18,"Vitamin C, Vitamin D",0.0,0.0,Bún,GiamCan
+Lẩu bò kho,198,34,12,7,"Vitamin A, Vitamin D",0.0,0.0,Món Việt khác,GiamCan
+Phở bò hấp,271,26,56,13,"Vitamin B12, Canxi",0.0,0.0,Phở,GiamCan
+Miến cá kho,333,12,57,3,"Vitamin C, Sắt",0.0,0.0,Miến,GiamCan
+Bún cá trộn,643,36,15,9,"Canxi, Vitamin A",0.0,0.0,Bún,TangCan
+Lẩu gà luộc,478,12,79,10,"Vitamin B6, Sắt",0.0,0.0,Món Việt khác,GiuDang
+Bún tôm luộc,404,25,84,24,"Vitamin C, Canxi",0.0,0.0,Bún,GiuDang
+Phở bò nướng,671,9,50,18,"Vitamin D, Sắt",0.0,0.0,Phở,TangCan
+Canh gà trộn,791,38,49,23,"Vitamin B6, Vitamin C",0.0,0.0,Món Việt khác,TangCan
+Hủ tiếu trứng kho,345,33,96,28,"Vitamin C, Vitamin B12",0.0,0.0,Món Việt khác,GiamCan
+Phở bò nướng,654,12,52,8,"Vitamin C, Vitamin B12",0.0,0.0,Phở,TangCan
+Lẩu heo kho,460,11,14,30,"Vitamin C, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Bún cá kho,755,37,100,29,"Vitamin C, Vitamin B12",0.0,0.0,Bún,TangCan
+Bún chay xào,169,10,45,27,"Vitamin C, Vitamin B6",0.0,0.0,Bún,GiamCan
+Cơm cá kho,566,19,100,3,"Vitamin B6, Vitamin A",0.0,0.0,Cơm,TangCan
+Lẩu bò luộc,294,35,96,7,"Canxi, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Lẩu chay trộn,243,18,44,14,"Sắt, Canxi",0.0,0.0,Món Việt khác,GiamCan
+Cơm cá kho,356,13,57,11,"Vitamin D, Vitamin A",0.0,0.0,Cơm,GiuDang
+Canh chay kho,356,18,90,12,"Vitamin A, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Cháo tôm trộn,297,17,90,29,"Vitamin C, Canxi",0.0,0.0,Cháo,GiamCan
+Cơm heo xào,290,11,88,9,"Vitamin C, Vitamin A",0.0,0.0,Cơm,GiamCan
+Lẩu gà nướng,257,16,55,19,"Canxi, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Bún tôm trộn,251,33,13,6,"Vitamin B6, Vitamin A",0.0,0.0,Bún,GiamCan
+Phở tôm kho,696,30,78,3,"Vitamin B6, Sắt",0.0,0.0,Phở,TangCan
+Bún trứng kho,782,34,20,13,"Vitamin B6, Vitamin A",0.0,0.0,Bún,TangCan
+Miến tôm hấp,695,32,28,14,"Vitamin A, Canxi",0.0,0.0,Miến,TangCan
+Phở cá xào,346,16,50,13,"Vitamin C, Vitamin B1",0.0,0.0,Phở,GiamCan
+Bánh mì cá kho,716,34,83,16,"Canxi, Sắt",0.0,0.0,Bánh,TangCan
+Hủ tiếu trứng kho,621,8,52,14,"Vitamin B1, Vitamin C",0.0,0.0,Món Việt khác,TangCan
+Miến cá trộn,394,32,28,6,"Vitamin B6, Sắt",0.0,0.0,Miến,GiuDang
+Cháo heo nướng,766,35,76,3,"Vitamin D, Sắt",0.0,0.0,Cháo,TangCan
+Cháo chay kho,760,40,55,23,"Sắt, Vitamin B12",0.0,0.0,Cháo,TangCan
+Cháo bò nướng,469,6,94,15,"Vitamin C, Vitamin D",0.0,0.0,Cháo,GiuDang
+Gỏi cá trộn,648,40,61,27,"Vitamin C, Vitamin B12",0.0,0.0,Gỏi,TangCan
+Phở bò kho,531,5,38,20,"Vitamin B6, Vitamin C",0.0,0.0,Phở,GiuDang
+Hủ tiếu chay trộn,704,16,32,14,"Vitamin D, Vitamin B12",0.0,0.0,Món Việt khác,TangCan
+Bánh mì tôm trộn,760,11,33,12,"Vitamin B1, Vitamin D",0.0,0.0,Bánh,TangCan
+Cơm cá luộc,522,40,83,20,"Canxi, Sắt",0.0,0.0,Cơm,GiuDang
+Miến heo chiên,765,6,80,30,"Canxi, Vitamin A",0.0,0.0,Miến,TangCan
+Lẩu heo xào,315,17,55,18,"Canxi, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Bánh mì bò chiên,395,36,75,23,"Vitamin A, Vitamin B12",0.0,0.0,Bánh,GiuDang
+Miến bò hấp,445,14,89,17,"Vitamin B12, Vitamin A",0.0,0.0,Miến,GiuDang
+Cháo bò luộc,161,40,92,5,"Vitamin A, Canxi",0.0,0.0,Cháo,GiamCan
+Bún gà trộn,159,35,61,24,"Vitamin A, Vitamin D",0.0,0.0,Bún,GiamCan
+Phở bò hấp,179,8,74,21,"Vitamin D, Canxi",0.0,0.0,Phở,GiamCan
+Hủ tiếu cá chiên,302,23,84,14,"Canxi, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Lẩu gà luộc,299,32,83,12,"Vitamin B12, Vitamin B6",0.0,0.0,Món Việt khác,GiamCan
+Canh trứng nướng,772,35,34,29,"Vitamin B12, Vitamin C",0.0,0.0,Món Việt khác,TangCan
+Cơm bò luộc,275,12,40,4,"Vitamin D, Vitamin B12",0.0,0.0,Cơm,GiamCan
+Hủ tiếu heo xào,661,37,15,10,"Sắt, Canxi",0.0,0.0,Món Việt khác,TangCan
+Miến cá nướng,733,35,49,11,"Canxi, Sắt",0.0,0.0,Miến,TangCan
+Hủ tiếu bò chiên,345,21,36,24,"Canxi, Sắt",0.0,0.0,Món Việt khác,GiamCan
+Cơm cá luộc,525,13,40,8,"Canxi, Vitamin A",0.0,0.0,Cơm,GiuDang
+Phở chay chiên,349,40,77,22,"Vitamin A, Sắt",0.0,0.0,Phở,GiamCan
+Phở chay nướng,540,30,95,11,"Vitamin B6, Canxi",0.0,0.0,Phở,GiuDang
+Miến bò kho,370,11,21,15,"Vitamin A, Canxi",0.0,0.0,Miến,GiuDang
+Miến gà trộn,258,31,27,9,"Vitamin C, Vitamin B6",0.0,0.0,Miến,GiamCan
+Gỏi chay kho,701,29,80,20,"Sắt, Vitamin A",0.0,0.0,Gỏi,TangCan
+Canh heo kho,460,18,30,19,"Vitamin B6, Vitamin A",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu chay trộn,500,24,14,11,"Vitamin B12, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Lẩu heo nướng,447,19,67,26,"Vitamin C, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu gà luộc,751,40,47,18,"Vitamin B1, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Gỏi gà trộn,263,22,46,24,"Vitamin B12, Vitamin C",0.0,0.0,Gỏi,GiamCan
+Gỏi gà nướng,551,11,99,13,"Vitamin A, Vitamin B12",0.0,0.0,Gỏi,TangCan
+Gỏi bò chiên,430,23,61,24,"Vitamin C, Vitamin D",0.0,0.0,Gỏi,GiuDang
+Hủ tiếu chay luộc,726,11,33,26,"Vitamin A, Vitamin D",0.0,0.0,Món Việt khác,TangCan
+Lẩu heo hấp,491,31,72,29,"Sắt, Vitamin A",0.0,0.0,Món Việt khác,GiuDang
+Bánh mì bò hấp,564,39,47,24,"Vitamin D, Sắt",0.0,0.0,Bánh,TangCan
+Bún chay hấp,533,33,68,15,"Vitamin B6, Vitamin D",0.0,0.0,Bún,GiuDang
+Bánh mì bò trộn,532,9,91,15,"Vitamin D, Vitamin B6",0.0,0.0,Bánh,GiuDang
+Bún tôm luộc,689,19,46,16,"Canxi, Vitamin B12",0.0,0.0,Bún,TangCan
+Bún gà hấp,667,16,70,15,"Vitamin D, Vitamin C",0.0,0.0,Bún,TangCan
+Phở trứng luộc,265,17,28,5,"Vitamin D, Vitamin C",0.0,0.0,Phở,GiamCan
+Miến cá luộc,792,19,31,8,"Vitamin B1, Vitamin A",0.0,0.0,Miến,TangCan
+Bún trứng nướng,475,30,50,7,"Sắt, Canxi",0.0,0.0,Bún,GiuDang
+Cháo gà xào,215,14,41,22,"Vitamin A, Canxi",0.0,0.0,Cháo,GiamCan
+Miến gà trộn,282,31,87,19,"Vitamin B1, Canxi",0.0,0.0,Miến,GiamCan
+Hủ tiếu tôm chiên,673,37,70,25,"Vitamin B1, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Miến tôm luộc,174,31,68,7,"Sắt, Canxi",0.0,0.0,Miến,GiamCan
+Phở cá kho,710,15,68,26,"Vitamin D, Canxi",0.0,0.0,Phở,TangCan
+Hủ tiếu bò luộc,751,17,89,28,"Canxi, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Bún heo luộc,469,28,38,12,"Sắt, Canxi",0.0,0.0,Bún,GiuDang
+Phở heo xào,181,31,52,12,"Vitamin D, Vitamin B6",0.0,0.0,Phở,GiamCan
+Hủ tiếu heo kho,485,27,38,7,"Vitamin A, Vitamin D",0.0,0.0,Món Việt khác,GiuDang
+Phở bò chiên,485,38,54,29,"Vitamin B1, Sắt",0.0,0.0,Phở,GiuDang
+Cháo gà luộc,372,37,67,9,"Vitamin B1, Vitamin C",0.0,0.0,Cháo,GiuDang
+Gỏi cá chiên,188,13,11,28,"Vitamin B6, Vitamin D",0.0,0.0,Gỏi,GiamCan
+Gỏi chay trộn,768,22,100,19,"Vitamin B1, Vitamin C",0.0,0.0,Gỏi,TangCan
+Lẩu gà hấp,332,27,16,13,"Sắt, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Bánh mì chay kho,537,15,81,23,"Vitamin A, Vitamin B1",0.0,0.0,Bánh,GiuDang
+Gỏi heo luộc,362,19,85,9,"Vitamin D, Sắt",0.0,0.0,Gỏi,GiuDang
+Gỏi bò nướng,551,32,57,25,"Vitamin C, Sắt",0.0,0.0,Gỏi,TangCan
+Bánh mì gà hấp,376,29,62,18,"Vitamin B1, Vitamin B12",0.0,0.0,Bánh,GiuDang
+Phở gà nướng,408,36,81,3,"Sắt, Vitamin D",0.0,0.0,Phở,GiuDang
+Cơm heo hấp,447,27,51,22,"Vitamin B6, Vitamin C",0.0,0.0,Cơm,GiuDang
+Miến tôm xào,235,9,80,17,"Vitamin D, Vitamin B1",0.0,0.0,Miến,GiamCan
+Hủ tiếu cá nướng,295,21,21,23,"Canxi, Vitamin A",0.0,0.0,Món Việt khác,GiamCan
+Bánh mì tôm luộc,276,33,40,19,"Canxi, Vitamin B12",0.0,0.0,Bánh,GiamCan
+Lẩu tôm xào,401,5,10,16,"Vitamin C, Vitamin B6",0.0,0.0,Món Việt khác,GiuDang
+Canh cá trộn,412,34,56,9,"Vitamin A, Vitamin C",0.0,0.0,Món Việt khác,GiuDang
+Canh cá xào,673,5,84,6,"Vitamin B12, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Miến bò xào,755,23,100,12,"Vitamin B6, Vitamin B12",0.0,0.0,Miến,TangCan
+Hủ tiếu gà chiên,659,21,70,23,"Vitamin B6, Vitamin B12",0.0,0.0,Món Việt khác,TangCan
+Lẩu bò trộn,743,12,68,15,"Vitamin C, Vitamin D",0.0,0.0,Món Việt khác,TangCan
+Hủ tiếu bò xào,741,33,44,11,"Vitamin B1, Canxi",0.0,0.0,Món Việt khác,TangCan
+Bánh mì bò trộn,586,40,63,11,"Canxi, Vitamin B6",0.0,0.0,Bánh,TangCan
+Phở trứng luộc,699,8,45,15,"Vitamin D, Vitamin B6",0.0,0.0,Phở,TangCan
+Bánh mì trứng hấp,336,31,84,15,"Vitamin B1, Canxi",0.0,0.0,Bánh,GiamCan
+Bún cá chiên,300,29,17,5,"Vitamin B6, Sắt",0.0,0.0,Bún,GiamCan
+Cháo gà luộc,237,13,65,22,"Vitamin B6, Vitamin B12",0.0,0.0,Cháo,GiamCan
+Bánh mì trứng xào,763,14,47,23,"Vitamin B1, Vitamin C",0.0,0.0,Bánh,TangCan
+Bún heo trộn,557,17,70,27,"Vitamin B6, Vitamin A",0.0,0.0,Bún,TangCan
+Phở tôm kho,706,13,62,18,"Vitamin B1, Vitamin B6",0.0,0.0,Phở,TangCan
+Lẩu tôm trộn,629,21,16,20,"Vitamin C, Vitamin B1",0.0,0.0,Món Việt khác,TangCan
+Canh chay kho,783,14,82,4,"Vitamin C, Vitamin B1",0.0,0.0,Món Việt khác,TangCan
+Phở heo nướng,776,28,89,17,"Vitamin B1, Vitamin D",0.0,0.0,Phở,TangCan
+Phở cá xào,674,6,96,12,"Vitamin C, Vitamin D",0.0,0.0,Phở,TangCan
+Hủ tiếu cá chiên,748,29,97,8,"Vitamin B6, Vitamin C",0.0,0.0,Món Việt khác,TangCan
+Canh chay xào,487,34,66,12,"Vitamin B1, Vitamin B12",0.0,0.0,Món Việt khác,GiuDang
+Cháo gà chiên,638,28,25,17,"Vitamin B1, Canxi",0.0,0.0,Cháo,TangCan
+Phở gà chiên,736,36,77,10,"Vitamin C, Canxi",0.0,0.0,Phở,TangCan
+Lẩu chay trộn,470,33,91,27,"Vitamin B12, Sắt",0.0,0.0,Món Việt khác,GiuDang
+Canh cá kho,353,20,79,21,"Canxi, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Cháo heo luộc,629,10,46,10,"Vitamin B1, Vitamin D",0.0,0.0,Cháo,TangCan
+Bánh mì trứng hấp,701,18,30,14,"Vitamin C, Vitamin B1",0.0,0.0,Bánh,TangCan
+Cháo chay luộc,700,34,48,23,"Vitamin B12, Sắt",0.0,0.0,Cháo,TangCan
+Gỏi chay hấp,254,15,43,26,"Sắt, Vitamin B1",0.0,0.0,Gỏi,GiamCan
+Bún trứng hấp,314,31,30,4,"Vitamin C, Vitamin B6",0.0,0.0,Bún,GiamCan
+Cháo bò trộn,563,17,27,11,"Vitamin D, Vitamin A",0.0,0.0,Cháo,TangCan
+Cháo trứng hấp,749,27,43,15,"Vitamin B12, Canxi",0.0,0.0,Cháo,TangCan
+Lẩu chay xào,179,38,74,30,"Vitamin D, Vitamin B12",0.0,0.0,Món Việt khác,GiamCan
+Miến heo hấp,293,27,87,26,"Vitamin A, Vitamin B1",0.0,0.0,Miến,GiamCan
+Phở tôm luộc,411,40,48,7,"Vitamin B6, Canxi",0.0,0.0,Phở,GiuDang
+Lẩu tôm xào,234,9,49,30,"Vitamin B12, Vitamin A",0.0,0.0,Món Việt khác,GiamCan
+Phở cá chiên,521,29,13,3,"Vitamin A, Vitamin B12",0.0,0.0,Phở,GiuDang
+Phở gà chiên,467,24,32,15,"Vitamin B1, Vitamin C",0.0,0.0,Phở,GiuDang
+Phở gà xào,464,32,11,18,"Sắt, Vitamin A",0.0,0.0,Phở,GiuDang
+Miến trứng trộn,548,32,55,14,"Vitamin B12, Vitamin B1",0.0,0.0,Miến,GiuDang
+Canh bò luộc,388,19,52,25,"Vitamin A, Vitamin D",0.0,0.0,Món Việt khác,GiuDang
+Canh chay hấp,219,38,60,18,"Canxi, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Hủ tiếu tôm kho,346,13,64,26,"Vitamin B1, Canxi",0.0,0.0,Món Việt khác,GiamCan
+Miến gà xào,601,25,51,28,"Vitamin A, Vitamin D",0.0,0.0,Miến,TangCan
+Gỏi cá nướng,774,20,65,28,"Sắt, Vitamin B1",0.0,0.0,Gỏi,TangCan
+Bún gà nướng,733,29,90,23,"Vitamin B12, Vitamin C",0.0,0.0,Bún,TangCan
+Miến tôm kho,155,39,79,11,"Vitamin C, Vitamin A",0.0,0.0,Miến,GiamCan
+Cơm trứng chiên,523,22,36,13,"Vitamin B12, Vitamin C",0.0,0.0,Cơm,GiuDang
+Bánh mì chay nướng,201,12,54,10,"Canxi, Vitamin C",0.0,0.0,Bánh,GiamCan
+Gỏi heo chiên,711,38,62,11,"Sắt, Vitamin D",0.0,0.0,Gỏi,TangCan
+Cháo trứng hấp,691,12,62,14,"Vitamin A, Sắt",0.0,0.0,Cháo,TangCan
+Hủ tiếu gà xào,460,7,42,4,"Canxi, Vitamin D",0.0,0.0,Món Việt khác,GiuDang
+Cháo chay xào,483,32,62,10,"Canxi, Vitamin B6",0.0,0.0,Cháo,GiuDang
+Bánh mì chay luộc,718,19,68,30,"Sắt, Vitamin A",0.0,0.0,Bánh,TangCan
+Bánh mì heo chiên,529,18,31,12,"Vitamin B12, Vitamin B6",0.0,0.0,Bánh,GiuDang
+Lẩu cá kho,555,19,14,14,"Canxi, Vitamin B12",0.0,0.0,Món Việt khác,TangCan
+Cơm chay hấp,344,12,32,3,"Vitamin C, Vitamin B1",0.0,0.0,Cơm,GiamCan
+Cơm cá nướng,423,7,52,7,"Canxi, Vitamin B6",0.0,0.0,Cơm,GiuDang
+Lẩu tôm trộn,268,39,93,7,"Vitamin A, Vitamin D",0.0,0.0,Món Việt khác,GiamCan
+Bún gà nướng,754,32,12,23,"Vitamin A, Vitamin B6",0.0,0.0,Bún,TangCan
+Bánh mì cá chiên,452,17,86,13,"Vitamin B1, Vitamin B6",0.0,0.0,Bánh,GiuDang
+Lẩu tôm nướng,482,17,50,8,"Vitamin B6, Vitamin C",0.0,0.0,Món Việt khác,GiuDang
+Miến cá hấp,680,36,40,3,"Vitamin B1, Vitamin B12",0.0,0.0,Miến,TangCan
+Hủ tiếu cá trộn,561,29,42,25,"Vitamin D, Canxi",0.0,0.0,Món Việt khác,TangCan
+Miến gà chiên,672,5,21,14,"Vitamin A, Vitamin B1",0.0,0.0,Miến,TangCan
+Bánh mì trứng nướng,493,6,84,10,"Vitamin A, Vitamin C",0.0,0.0,Bánh,GiuDang
+Gỏi trứng trộn,265,5,53,22,"Vitamin B1, Vitamin A",0.0,0.0,Gỏi,GiamCan
+Lẩu heo luộc,584,29,20,5,"Vitamin B1, Vitamin B12",0.0,0.0,Món Việt khác,TangCan
+Phở trứng nướng,408,40,45,10,"Sắt, Vitamin A",0.0,0.0,Phở,GiuDang
+Cháo tôm hấp,252,24,42,16,"Vitamin B12, Vitamin C",0.0,0.0,Cháo,GiamCan
+Canh cá xào,191,10,12,16,"Vitamin B6, Vitamin A",0.0,0.0,Món Việt khác,GiamCan
+Bánh mì gà kho,370,9,70,19,"Vitamin B6, Vitamin B1",0.0,0.0,Bánh,GiuDang
+Lẩu chay nướng,557,28,30,6,"Sắt, Vitamin B6",0.0,0.0,Món Việt khác,TangCan
+Hủ tiếu cá kho,197,20,19,6,"Sắt, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Gỏi gà luộc,439,32,50,22,"Vitamin B12, Vitamin B1",0.0,0.0,Gỏi,GiuDang
+Miến gà kho,723,39,71,25,"Vitamin B6, Canxi",0.0,0.0,Miến,TangCan
+Bún heo luộc,760,28,31,6,"Sắt, Canxi",0.0,0.0,Bún,TangCan
+Canh cá kho,501,24,59,14,"Sắt, Vitamin C",0.0,0.0,Món Việt khác,GiuDang
+Cơm gà xào,799,38,93,18,"Vitamin A, Vitamin B12",0.0,0.0,Cơm,TangCan
+Phở trứng nướng,764,27,60,7,"Sắt, Vitamin C",0.0,0.0,Phở,TangCan
+Miến tôm chiên,216,26,76,30,"Vitamin B1, Vitamin B12",0.0,0.0,Miến,GiamCan
+Cơm gà luộc,422,25,45,29,"Vitamin B12, Vitamin C",0.0,0.0,Cơm,GiuDang
+Miến tôm xào,372,27,46,11,"Canxi, Sắt",0.0,0.0,Miến,GiuDang
+Miến gà xào,332,33,30,4,"Vitamin B1, Vitamin A",0.0,0.0,Miến,GiamCan
+Miến bò trộn,427,33,82,14,"Vitamin B6, Vitamin C",0.0,0.0,Miến,GiuDang
+Cháo tôm trộn,185,26,69,17,"Vitamin B1, Canxi",0.0,0.0,Cháo,GiamCan
+Cháo heo hấp,768,24,53,24,"Vitamin B12, Vitamin D",0.0,0.0,Cháo,TangCan
+Bánh mì bò xào,675,30,33,7,"Vitamin A, Sắt",0.0,0.0,Bánh,TangCan
+Miến gà nướng,196,32,67,7,"Vitamin C, Vitamin A",0.0,0.0,Miến,GiamCan
+Phở trứng luộc,176,23,36,3,"Canxi, Vitamin B1",0.0,0.0,Phở,GiamCan
+Hủ tiếu chay luộc,256,18,99,23,"Vitamin A, Vitamin B12",0.0,0.0,Món Việt khác,GiamCan
+Bún bò kho,252,17,50,17,"Vitamin C, Sắt",0.0,0.0,Bún,GiamCan
+Miến cá nướng,443,21,31,20,"Canxi, Vitamin A",0.0,0.0,Miến,GiuDang
+Miến bò nướng,628,22,41,19,"Canxi, Vitamin A",0.0,0.0,Miến,TangCan
+Bánh mì heo kho,230,17,30,5,"Vitamin B1, Vitamin B12",0.0,0.0,Bánh,GiamCan
+Gỏi trứng hấp,501,10,44,12,"Vitamin A, Vitamin B6",0.0,0.0,Gỏi,GiuDang
+Phở chay nướng,266,32,12,4,"Vitamin D, Canxi",0.0,0.0,Phở,GiamCan
+Bún bò trộn,685,35,36,29,"Vitamin D, Vitamin A",0.0,0.0,Bún,TangCan
+Bún tôm trộn,659,11,15,17,"Vitamin B1, Vitamin B12",0.0,0.0,Bún,TangCan
+Cháo bò luộc,588,10,74,7,"Vitamin B1, Vitamin C",0.0,0.0,Cháo,TangCan
+Bún bò trộn,512,37,93,3,"Vitamin B6, Vitamin A",0.0,0.0,Bún,GiuDang
+Bún bò kho,728,40,66,7,"Vitamin B6, Canxi",0.0,0.0,Bún,TangCan
+Lẩu tôm hấp,421,37,38,25,"Vitamin B12, Vitamin C",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu gà hấp,325,34,71,5,"Vitamin D, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Lẩu tôm nướng,469,18,43,23,"Vitamin A, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Gỏi chay trộn,725,20,11,20,"Vitamin B12, Vitamin A",0.0,0.0,Gỏi,TangCan
+Cháo gà luộc,777,40,73,26,"Vitamin B1, Vitamin D",0.0,0.0,Cháo,TangCan
+Miến cá chiên,603,26,55,9,"Vitamin B12, Canxi",0.0,0.0,Miến,TangCan
+Hủ tiếu heo chiên,617,7,56,17,"Canxi, Sắt",0.0,0.0,Món Việt khác,TangCan
+Cháo cá nướng,557,28,20,14,"Vitamin B6, Vitamin B12",0.0,0.0,Cháo,TangCan
+Hủ tiếu bò kho,652,17,78,16,"Sắt, Canxi",0.0,0.0,Món Việt khác,TangCan
+Bún cá trộn,339,38,14,9,"Vitamin B12, Vitamin A",0.0,0.0,Bún,GiamCan
+Hủ tiếu cá kho,446,22,49,19,"Vitamin B12, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Miến trứng xào,703,10,56,16,"Vitamin B6, Sắt",0.0,0.0,Miến,TangCan
+Miến cá chiên,458,27,79,7,"Vitamin B1, Vitamin D",0.0,0.0,Miến,GiuDang
+Cháo trứng hấp,717,22,36,29,"Vitamin B12, Vitamin B1",0.0,0.0,Cháo,TangCan
+Phở cá hấp,245,30,57,4,"Vitamin B12, Canxi",0.0,0.0,Phở,GiamCan
+Canh tôm kho,396,17,51,30,"Vitamin D, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Bún bò xào,623,7,63,18,"Vitamin C, Canxi",0.0,0.0,Bún,TangCan
+Cháo gà nướng,403,36,50,19,"Vitamin B12, Canxi",0.0,0.0,Cháo,GiuDang
+Canh gà nướng,412,36,70,19,"Vitamin A, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu cá kho,560,25,17,18,"Canxi, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Bánh mì cá xào,386,31,13,30,"Vitamin B6, Vitamin A",0.0,0.0,Bánh,GiuDang
+Lẩu tôm luộc,260,5,90,21,"Vitamin B12, Vitamin A",0.0,0.0,Món Việt khác,GiamCan
+Miến gà kho,525,25,67,28,"Vitamin C, Vitamin B12",0.0,0.0,Miến,GiuDang
+Bánh mì chay hấp,249,5,49,16,"Canxi, Vitamin B6",0.0,0.0,Bánh,GiamCan
+Cháo cá luộc,259,21,28,13,"Canxi, Vitamin B1",0.0,0.0,Cháo,GiamCan
+Gỏi heo chiên,655,24,42,8,"Vitamin B1, Vitamin D",0.0,0.0,Gỏi,TangCan
+Cơm tôm xào,491,20,60,18,"Vitamin A, Vitamin C",0.0,0.0,Cơm,GiuDang
+Lẩu gà chiên,291,23,65,18,"Vitamin B6, Vitamin A",0.0,0.0,Món Việt khác,GiamCan
+Miến heo hấp,534,12,45,14,"Vitamin D, Vitamin B1",0.0,0.0,Miến,GiuDang
+Bún cá kho,163,18,15,7,"Vitamin B6, Vitamin D",0.0,0.0,Bún,GiamCan
+Gỏi bò luộc,289,25,42,15,"Vitamin B6, Vitamin C",0.0,0.0,Gỏi,GiamCan
+Hủ tiếu trứng xào,151,34,43,19,"Canxi, Vitamin B12",0.0,0.0,Món Việt khác,GiamCan
+Cơm chay kho,754,27,88,23,"Vitamin B12, Canxi",0.0,0.0,Cơm,TangCan
+Bánh mì trứng luộc,247,31,71,6,"Vitamin C, Vitamin D",0.0,0.0,Bánh,GiamCan
+Hủ tiếu bò kho,166,5,100,9,"Sắt, Vitamin B12",0.0,0.0,Món Việt khác,GiamCan
+Gỏi trứng luộc,782,14,17,11,"Vitamin A, Sắt",0.0,0.0,Gỏi,TangCan
+Miến chay kho,580,11,48,19,"Vitamin B6, Vitamin C",0.0,0.0,Miến,TangCan
+Hủ tiếu heo chiên,289,14,17,5,"Sắt, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Lẩu trứng nướng,314,11,13,5,"Sắt, Canxi",0.0,0.0,Món Việt khác,GiamCan
+Hủ tiếu trứng luộc,448,28,88,9,"Vitamin B1, Vitamin D",0.0,0.0,Món Việt khác,GiuDang
+Bún heo xào,622,14,75,19,"Vitamin B6, Vitamin B12",0.0,0.0,Bún,TangCan
+Canh gà nướng,452,25,83,19,"Vitamin B1, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Lẩu gà hấp,386,30,17,20,"Vitamin A, Vitamin D",0.0,0.0,Món Việt khác,GiuDang
+Bánh mì chay hấp,703,17,48,21,"Vitamin D, Vitamin C",0.0,0.0,Bánh,TangCan
+Lẩu trứng nướng,610,15,71,6,"Canxi, Vitamin C",0.0,0.0,Món Việt khác,TangCan
+Cháo gà chiên,527,17,12,17,"Vitamin B1, Vitamin B6",0.0,0.0,Cháo,GiuDang
+Bún bò chiên,255,18,38,14,"Canxi, Vitamin D",0.0,0.0,Bún,GiamCan
+Miến cá xào,181,28,14,12,"Vitamin B1, Vitamin B6",0.0,0.0,Miến,GiamCan
+Miến tôm kho,305,37,79,17,"Sắt, Vitamin A",0.0,0.0,Miến,GiamCan
+Bún bò trộn,484,16,79,24,"Sắt, Vitamin C",0.0,0.0,Bún,GiuDang
+Canh trứng chiên,650,36,46,5,"Vitamin C, Vitamin B1",0.0,0.0,Món Việt khác,TangCan
+Gỏi trứng chiên,421,39,94,13,"Vitamin B12, Vitamin A",0.0,0.0,Gỏi,GiuDang
+Cơm bò kho,392,20,61,9,"Vitamin A, Canxi",0.0,0.0,Cơm,GiuDang
+Bún trứng kho,250,28,95,13,"Sắt, Vitamin B12",0.0,0.0,Bún,GiamCan
+Hủ tiếu chay luộc,399,27,60,12,"Vitamin B1, Vitamin B12",0.0,0.0,Món Việt khác,GiuDang
+Canh bò kho,547,23,39,8,"Vitamin B12, Sắt",0.0,0.0,Món Việt khác,GiuDang
+Bánh mì chay chiên,247,15,75,16,"Sắt, Vitamin A",0.0,0.0,Bánh,GiamCan
+Phở gà xào,793,29,24,26,"Vitamin B12, Canxi",0.0,0.0,Phở,TangCan
+Bún cá nướng,216,15,69,26,"Vitamin C, Vitamin B6",0.0,0.0,Bún,GiamCan
+Hủ tiếu trứng xào,169,32,32,10,"Vitamin D, Canxi",0.0,0.0,Món Việt khác,GiamCan
+Miến chay nướng,152,8,23,3,"Vitamin B1, Vitamin A",0.0,0.0,Miến,GiamCan
+Bánh mì heo xào,188,23,65,29,"Canxi, Vitamin B6",0.0,0.0,Bánh,GiamCan
+Hủ tiếu cá luộc,428,10,69,22,"Vitamin C, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Phở cá xào,334,24,62,20,"Vitamin B6, Vitamin A",0.0,0.0,Phở,GiamCan
+Gỏi gà kho,594,20,27,28,"Vitamin C, Vitamin B12",0.0,0.0,Gỏi,TangCan
+Hủ tiếu tôm luộc,255,13,46,30,"Sắt, Vitamin C",0.0,0.0,Món Việt khác,GiamCan
+Lẩu gà chiên,367,37,89,29,"Vitamin D, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Cháo tôm luộc,298,32,24,28,"Canxi, Vitamin B12",0.0,0.0,Cháo,GiamCan
+Lẩu tôm xào,670,36,20,5,"Vitamin A, Vitamin B1",0.0,0.0,Món Việt khác,TangCan
+Bánh mì tôm luộc,518,28,58,8,"Vitamin C, Canxi",0.0,0.0,Bánh,GiuDang
+Bánh mì bò luộc,737,27,94,20,"Vitamin C, Vitamin B12",0.0,0.0,Bánh,TangCan
+Miến cá luộc,663,35,97,21,"Vitamin A, Vitamin B6",0.0,0.0,Miến,TangCan
+Gỏi cá nướng,333,13,50,18,"Canxi, Vitamin C",0.0,0.0,Gỏi,GiamCan
+Cơm cá chiên,609,17,72,28,"Vitamin B12, Vitamin A",0.0,0.0,Cơm,TangCan
+Gỏi gà chiên,771,32,52,22,"Vitamin D, Vitamin B1",0.0,0.0,Gỏi,TangCan
+Canh bò luộc,353,25,38,12,"Vitamin B6, Vitamin A",0.0,0.0,Món Việt khác,GiuDang
+Miến heo chiên,619,29,32,16,"Vitamin D, Canxi",0.0,0.0,Miến,TangCan
+Canh trứng hấp,482,18,55,18,"Vitamin C, Canxi",0.0,0.0,Món Việt khác,GiuDang
+Miến bò chiên,445,31,85,18,"Vitamin A, Vitamin B6",0.0,0.0,Miến,GiuDang
+Hủ tiếu bò chiên,345,38,14,17,"Vitamin D, Vitamin B1",0.0,0.0,Món Việt khác,GiamCan
+Phở chay luộc,747,31,59,18,"Canxi, Vitamin B6",0.0,0.0,Phở,TangCan
+Gỏi tôm luộc,540,17,36,25,"Vitamin B6, Sắt",0.0,0.0,Gỏi,GiuDang
+Phở cá luộc,229,22,94,12,"Vitamin D, Vitamin B1",0.0,0.0,Phở,GiamCan
+Phở cá chiên,307,27,98,27,"Vitamin B6, Canxi",0.0,0.0,Phở,GiamCan
+Miến cá hấp,587,9,33,4,"Canxi, Vitamin A",0.0,0.0,Miến,TangCan
+Bánh mì heo kho,609,20,57,13,"Vitamin B6, Vitamin D",0.0,0.0,Bánh,TangCan
+Bún cá hấp,564,31,71,10,"Vitamin A, Vitamin B6",0.0,0.0,Bún,TangCan
+Cháo bò nướng,202,34,64,18,"Vitamin A, Vitamin B6",0.0,0.0,Cháo,GiamCan
+Lẩu tôm xào,518,19,56,8,"Sắt, Vitamin B12",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu gà kho,366,29,58,20,"Vitamin B12, Vitamin B1",0.0,0.0,Món Việt khác,GiuDang
+Hủ tiếu tôm trộn,233,34,55,25,"Vitamin A, Vitamin B12",0.0,0.0,Món Việt khác,GiamCan
+Cơm trứng chiên,501,37,94,22,"Vitamin C, Canxi",0.0,0.0,Cơm,GiuDang
+Cháo heo trộn,448,20,74,25,"Sắt, Vitamin B1",0.0,0.0,Cháo,GiuDang
+Cơm tôm trộn,741,19,13,16,"Vitamin D, Vitamin B12",0.0,0.0,Cơm,TangCan
+Lẩu cá luộc,654,22,54,16,"Sắt, Vitamin A",0.0,0.0,Món Việt khác,TangCan
+Cơm bò nướng,362,10,80,5,"Sắt, Vitamin B12",0.0,0.0,Cơm,GiuDang
+Bún cá kho,254,21,83,28,"Vitamin A, Vitamin B12",0.0,0.0,Bún,GiamCan
+Gỏi tôm luộc,504,15,75,22,"Vitamin B1, Sắt",0.0,0.0,Gỏi,GiuDang
+Gỏi trứng chiên,436,34,58,15,"Vitamin B1, Vitamin D",0.0,0.0,Gỏi,GiuDang
+Gỏi bò chiên,168,36,45,8,"Canxi, Vitamin B1",0.0,0.0,Gỏi,GiamCan
+Phở heo luộc,544,34,64,13,"Vitamin B12, Sắt",0.0,0.0,Phở,GiuDang
